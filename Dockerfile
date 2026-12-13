@@ -1,6 +1,6 @@
 # Static build served by nginx. Built by .github/workflows/image.yml and pulled
 # by the homelab "fusion" stack (internal only, behind Traefik's LAN allowlist).
-FROM node:22.24.0-alpine@sha256:2dcba0c1231f6aeb65339ab6c76a46f4c1e5f697de5a48243abdcbf50edbc498 AS build
+FROM node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
